@@ -2,7 +2,7 @@
 
 Скриншот и описание процесса подключения GitHub-аккаунта к DeepSeek Harness (DSH) на Windows 10 без администраторских прав.
 
-![Процесс привязки GitHub к DeepSeek](Привязка%20Git%20Hub%20к%20DeepSeek.jpg)
+![Процесс привязки GitHub к DeepSeek](%D0%9F%D1%80%D0%B8%D0%B2%D1%8F%D0%B7%D0%BA%D0%B0%20Git%20Hub%20%D0%BA%20DeepSeek.jpg)
 
 ## Итог
 
